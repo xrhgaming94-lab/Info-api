@@ -29,7 +29,7 @@ SUPPORTED_REGIONS = [
     "IND", "SG", "ID", "BR", "VN", "US", "SAC", "NA",
     "RU", "TH", "TW", "BD", "PK", "ME", "CIS", "EUROPE"
 ]
-API_KEY = "STARGMR"
+API_KEY = "TRIAL1"
 
 # Region token sharing groups
 AMERICAS_GROUP = ["BR", "NA", "SAC", "US"]
