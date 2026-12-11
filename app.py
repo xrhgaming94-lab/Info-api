@@ -391,7 +391,7 @@ def require_api_key(fn):
             key = request.form.get('key')
         if key != API_KEY:
             return jsonify({"error": "Invalid or missing API key",
-                            "hint": "Add ?key=STARGMR"}), 401
+                            "hint": "Add ?key=YOURKEY"}), 401
         return fn(*a, **k)
     return wrapper
 
